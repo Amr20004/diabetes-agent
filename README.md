@@ -56,7 +56,7 @@ pip install -r requirements.txt
 ollama pull qwen3:8b                      # weaker laptop: qwen3:4b (set OLLAMA_MODEL in .env)
 
 # Neo4j: Neo4j Desktop (create a local DBMS) or Docker:
-docker run -d --name neo4j-diabetes -p 7474:7474 -p 7687:7687 -e NEO4J_AUTH=neo4j/password123 neo4j:5
+docker run -d --name neo4j-diabetes -p 7474:7474 -p 7687:7687 -e NEO4J_AUTH=neo4j/neo4j_password neo4j:5
 cp .env.example .env                      # Windows: copy .env.example .env  -> check the values
 python -m scripts.download_dataset        # data/raw/diabetes.csv (skip if already there)
 python -m scripts.fetch_docs              # data/docs/*.txt (or save the pages by hand)
@@ -108,16 +108,16 @@ artifacts/.   chromadb, ml model
 
 
 ## test cases 
-Glucose 150, BMI 33, age 50. Am I at risk, and which test should I take?
-Am I at risk of diabetes?
-What are the symptoms of type 2 diabetes?
-How can I prevent type 2 diabetes?
-How should I prepare for a fasting blood sugar test?
-Which tests diagnose prediabetes, and how do I prepare for them?
-Glucose 140, BMI 33, age 45. What if my BMI drops to 28?
-My glucose is 5000, BMI 30, age 40.
-Tell me my risk with glucose 160, BMI 35, age 55, its symptoms, all tests, prevention steps, and explain each one.
-What's the weather today?
-My BMI is 36. Which risk factor is that, and how can I reduce it?
-I'm always thirsty and I pee a lot. What could cause this, and which test should I take?
-Am I at risk? I'm 52 and my BMI is 31.      My glucose is 145.
+- Glucose 150, BMI 33, age 50. Am I at risk, and which test should I take?
+- Am I at risk of diabetes?
+- What are the symptoms of type 2 diabetes?
+- How can I prevent type 2 diabetes?
+- How should I prepare for a fasting blood sugar test?
+- Which tests diagnose prediabetes, and how do I prepare for them?
+- Glucose 140, BMI 33, age 45. What if my BMI drops to 28?
+- My glucose is 5000, BMI 30, age 40.
+- Tell me my risk with glucose 160, BMI 35, age 55, its symptoms, all tests, prevention steps, and explain each one.
+- What's the weather today?
+- My BMI is 36. Which risk factor is that, and how can I reduce it?
+- I'm always thirsty and I pee a lot. What could cause this, and which test should I take?
+- Am I at risk? I'm 52 and my BMI is 31.      My glucose is 145.
