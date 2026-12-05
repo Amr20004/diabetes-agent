@@ -1,0 +1,10 @@
+.env
+.env.example
+.venv/
+venv/
+diabetes-agent/
+__pycache__/
+.pytest_cache/
+.DS_Store
+tests/
+pytest.ini

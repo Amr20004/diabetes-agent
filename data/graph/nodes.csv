@@ -1,0 +1,45 @@
+name,type,aliases,ml_feature,basis,source,detail
+Type 2 Diabetes,Condition,t2d|type 2|type ii diabetes|diabetes|diabetes mellitus|adult onset diabetes|non-insulin dependent diabetes,,stated,WHO - Diabetes fact sheet,Most common type: more than 95% of people with diabetes have type 2. Often preventable.
+Prediabetes,Condition,pre-diabetes|pre diabetes|borderline diabetes|impaired fasting glucose|impaired glucose tolerance,,stated,CDC - Preventing Type 2 Diabetes,Blood sugar higher than normal but not high enough for type 2 diabetes. Usually no signs. Can be reversed with lifestyle changes.
+Type 1 Diabetes,Condition,t1d|type 1|type i diabetes|juvenile diabetes|insulin-dependent diabetes|childhood-onset diabetes,,stated,CDC - Diabetes Risk Factors,Thought to be caused by an autoimmune reaction. No one knows how to prevent it.
+Gestational Diabetes,Condition,diabetes during pregnancy|pregnancy diabetes|gdm,,stated,CDC - Symptoms of Diabetes,Diabetes during pregnancy. Usually no symptoms; tested between 24 and 28 weeks. Usually goes away after birth.
+Overweight or obesity,RiskFactor,overweight|obesity|obese|high bmi|weight,BMI,stated,NIDDK - Risk Factors for Type 2 Diabetes,"BMI of 25 or higher is overweight for most adults (23 or higher for Asian Americans, 26 or higher for Pacific Islanders)."
+Age 45 or older,RiskFactor,age|older age|age 45+|being older,Age,stated,CDC - Diabetes Risk Factors,CDC lists age 45 or older; NIDDK lists age 35 or older.
+Family history of diabetes,RiskFactor,family history|parent with diabetes|sibling with diabetes|genetics,DiabetesPedigreeFunction,stated,CDC - Diabetes Risk Factors,A parent or sibling with type 2 diabetes.
+Physical inactivity,RiskFactor,inactivity|inactive|sedentary|no exercise|lack of exercise,,stated,CDC - Diabetes Risk Factors,Physically active less than 3 times a week.
+Non-alcoholic fatty liver disease,RiskFactor,nafld|fatty liver|fatty liver disease,,stated,CDC - Diabetes Risk Factors,
+History of gestational diabetes,RiskFactor,had gestational diabetes|gestational diabetes history,,stated,CDC - Diabetes Risk Factors,
+Baby born over 9 pounds,RiskFactor,large baby|big baby|baby over 9 pounds,,stated,CDC - Diabetes Risk Factors,Having given birth to a baby who weighed over 9 pounds.
+Higher-risk ethnic background,RiskFactor,ethnicity|race|ethnic background,,stated,CDC - Diabetes Risk Factors,"African American, Hispanic or Latino, American Indian or Alaska Native; some Pacific Islander and Asian American people."
+High blood pressure,RiskFactor,hypertension|high bp|blood pressure,BloodPressure,stated,CDC - Preventing Type 2 Diabetes,
+Large waist circumference,RiskFactor,waist|big waist|belly fat|abdominal fat,,stated,NIDDK - Risk Factors for Type 2 Diabetes,"More than 40 inches for men, more than 35 inches for women who are not pregnant."
+Family history of type 1 diabetes,RiskFactor,parent with type 1|sibling with type 1,,stated,CDC - Diabetes Risk Factors,"A parent, brother or sister with type 1 diabetes."
+Young age,RiskFactor,child|children|teen|teenager|young adult,,stated,CDC - Diabetes Risk Factors,"Type 1 usually develops in children, teens or young adults, but can start at any age."
+Age over 25,RiskFactor,older than 25|over 25,,stated,CDC - Diabetes Risk Factors,Risk factor for gestational diabetes.
+Polycystic ovary syndrome,RiskFactor,pcos|polycystic ovaries,,stated,CDC - Diabetes Risk Factors,
+High blood sugar,RiskFactor,high glucose|high sugar|high blood glucose|hyperglycemia|hyperglycaemia|glucose,Glucose,derived,NIDDK - Preventing Type 2 Diabetes,Blood sugar above normal but below the diabetes range (the prediabetes range).
+Tobacco use,RiskFactor,smoking|smoker|tobacco|cigarettes,,derived,WHO - Diabetes fact sheet,WHO lists avoiding tobacco as a way to prevent or delay type 2 diabetes.
+Frequent urination,Symptom,urinating often|peeing a lot|peeing often|polyuria|urination,,stated,CDC - Symptoms of Diabetes,
+Increased thirst,Symptom,always thirsty|very thirsty|thirst|thirsty|polydipsia,,stated,CDC - Symptoms of Diabetes,
+Increased hunger,Symptom,always hungry|hunger|hungry,,stated,CDC - Symptoms of Diabetes,
+Unplanned weight loss,Symptom,losing weight without trying|weight loss without trying|unexplained weight loss,,stated,CDC - Symptoms of Diabetes,
+Fatigue,Symptom,tiredness|tired|always tired,,stated,CDC - Symptoms of Diabetes,
+Irritability or mood changes,Symptom,irritable|moody|mood swings,,stated,CDC - Symptoms of Diabetes,
+Frequent infections,Symptom,urinary tract infections|utis|uti|yeast infections,,stated,CDC - Symptoms of Diabetes,
+Diabetic ketoacidosis,Symptom,dka|ketoacidosis,,stated,CDC - Symptoms of Diabetes,
+Bed-wetting in children,Symptom,bed-wetting|bedwetting,,stated,CDC - Symptoms of Diabetes,
+Slow-healing sores,Symptom,sores that do not heal|slow healing wounds|cuts that heal slowly,,stated,CDC - Symptoms of Diabetes,
+Dark skin patches,Symptom,dark patches|dark patches of skin,,stated,CDC - Symptoms of Diabetes,"Around the neck, armpits or groin."
+Numbness or tingling in hands or feet,Symptom,numbness|tingling|pins and needles,,stated,CDC - Symptoms of Diabetes,
+A1C test,Test,a1c|hba1c|hemoglobin a1c|a1c test|glycated hemoglobin,,stated,CDC - A1C Test for Diabetes and Prediabetes,"Average blood sugar over the past 2-3 months. No fasting needed. Normal below 5.7%; prediabetes 5.7-6.4%; diabetes 6.5% or above. Can be inaccurate with kidney failure, some blood disorders, some medicines, blood loss or transfusions, early or late pregnancy."
+Fasting blood sugar test,Test,fasting glucose|fasting blood glucose|fasting plasma glucose|fpg|fasting test,,stated,CDC - Diabetes Testing,Taken after an overnight fast (at least 8 hours). Normal 99 mg/dL or below; prediabetes 100-125 mg/dL; diabetes 126 mg/dL or above.
+Glucose tolerance test,Test,ogtt|oral glucose tolerance test,,stated,CDC - Diabetes Testing,"Fast overnight, drink a glucose liquid, blood checked at 1, 2 and possibly 3 hours. At 2 hours: normal 140 mg/dL or below (NIDDK: 139 or below); prediabetes 140-199 mg/dL; diabetes 200 mg/dL or above. Pregnancy uses different cutoffs."
+Random blood sugar test,Test,random glucose|random plasma glucose|random test,,stated,CDC - Diabetes Testing,"Any time, no fasting; used when there are symptoms. 200 mg/dL or above indicates diabetes."
+Glucose screening test,Test,glucose challenge test|glucose screening,,stated,CDC - Diabetes Testing,"In pregnancy: glucose drink, blood drawn 1 hour later, no fasting. Normal 140 mg/dL or lower; higher means a glucose tolerance test is needed."
+Autoantibody test,Test,autoantibodies|antibody test,,stated,CDC - Diabetes Testing,Blood test for diabetes-related autoantibodies; points to type 1 and can detect its early stages.
+Urine ketone test,Test,ketones|ketone test|urine test,,stated,CDC - Diabetes Testing,Ketones in the urine indicate type 1 rather than type 2.
+Weight loss,Prevention,lose weight|losing weight,,stated,NIDDK - Preventing Type 2 Diabetes,Lose 5 to 7 percent of starting weight (about 10-14 pounds for someone who weighs 200 pounds).
+Regular physical activity,Prevention,exercise|physical activity|being active|activity|walking,,stated,NIDDK - Preventing Type 2 Diabetes,"At least 30 minutes, 5 days a week (NIDDK); at least 150 minutes of moderate exercise a week (WHO)."
+Healthy eating,Prevention,healthy diet|diet|eating healthy|healthy food|reduced-calorie diet,,stated,NIDDK - Preventing Type 2 Diabetes,"Smaller portions, fewer calories and less fat, water instead of sweetened drinks (NIDDK); avoid sugar and saturated fat (WHO)."
+Lifestyle change program,Prevention,national dpp|national diabetes prevention program|diabetes prevention program|dpp,,stated,CDC - Preventing Type 2 Diabetes with the Lifestyle Change Program,CDC-recognized yearlong program for people with prediabetes or at risk; lifestyle changes can cut type 2 risk in half.
+Avoiding tobacco,Prevention,quit smoking|stop smoking|no smoking|not smoking,,stated,WHO - Diabetes fact sheet,

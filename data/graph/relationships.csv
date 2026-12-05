@@ -1,0 +1,78 @@
+source,relationship,target,basis,doc,evidence
+Overweight or obesity,INCREASES_RISK_OF,Type 2 Diabetes,stated,CDC - Diabetes Risk Factors,You're at risk for both prediabetes and type 2 diabetes if you: Have overweight or obesity.
+Overweight or obesity,INCREASES_RISK_OF,Prediabetes,stated,CDC - Diabetes Risk Factors,You're at risk for both prediabetes and type 2 diabetes if you: Have overweight or obesity.
+Overweight or obesity,INCREASES_RISK_OF,Gestational Diabetes,stated,CDC - Diabetes Risk Factors,You're at risk for gestational diabetes (diabetes while pregnant) if you: ... Have overweight or obesity. Are more than 25 years old.
+Age 45 or older,INCREASES_RISK_OF,Type 2 Diabetes,stated,CDC - Diabetes Risk Factors,Are age 45 or older.
+Age 45 or older,INCREASES_RISK_OF,Prediabetes,stated,CDC - Diabetes Risk Factors,Are age 45 or older.
+Family history of diabetes,INCREASES_RISK_OF,Type 2 Diabetes,stated,CDC - Diabetes Risk Factors,Have a parent or sibling with type 2 diabetes.
+Family history of diabetes,INCREASES_RISK_OF,Prediabetes,stated,CDC - Diabetes Risk Factors,Have a parent or sibling with type 2 diabetes.
+Family history of diabetes,INCREASES_RISK_OF,Gestational Diabetes,stated,CDC - Diabetes Risk Factors,You're at risk for gestational diabetes (diabetes while pregnant) if you: ... Have a family history of type 2 diabetes.
+Physical inactivity,INCREASES_RISK_OF,Type 2 Diabetes,stated,CDC - Diabetes Risk Factors,Are physically active less than 3 times a week.
+Physical inactivity,INCREASES_RISK_OF,Prediabetes,stated,CDC - Diabetes Risk Factors,Are physically active less than 3 times a week.
+Non-alcoholic fatty liver disease,INCREASES_RISK_OF,Type 2 Diabetes,stated,CDC - Diabetes Risk Factors,Have non-alcoholic fatty liver disease (NAFLD).
+Non-alcoholic fatty liver disease,INCREASES_RISK_OF,Prediabetes,stated,CDC - Diabetes Risk Factors,Have non-alcoholic fatty liver disease (NAFLD).
+History of gestational diabetes,INCREASES_RISK_OF,Type 2 Diabetes,stated,CDC - Diabetes Risk Factors,having a history of gestational diabetes increases your risk for type 2 diabetes
+History of gestational diabetes,INCREASES_RISK_OF,Prediabetes,stated,CDC - Diabetes Risk Factors,Have ever had gestational diabetes (diabetes during pregnancy)
+History of gestational diabetes,INCREASES_RISK_OF,Gestational Diabetes,stated,CDC - Diabetes Risk Factors,Had gestational diabetes during a previous pregnancy.
+Baby born over 9 pounds,INCREASES_RISK_OF,Type 2 Diabetes,stated,CDC - Diabetes Risk Factors,given birth to a baby who weighed over 9 pounds.
+Baby born over 9 pounds,INCREASES_RISK_OF,Prediabetes,stated,CDC - Diabetes Risk Factors,given birth to a baby who weighed over 9 pounds.
+Baby born over 9 pounds,INCREASES_RISK_OF,Gestational Diabetes,stated,CDC - Diabetes Risk Factors,Have given birth to a baby who weighed over 9 pounds.
+Higher-risk ethnic background,INCREASES_RISK_OF,Type 2 Diabetes,stated,CDC - Diabetes Risk Factors,"Are an African American, Hispanic or Latino, American Indian, or Alaska Native person."
+Higher-risk ethnic background,INCREASES_RISK_OF,Prediabetes,stated,CDC - Diabetes Risk Factors,"Are an African American, Hispanic or Latino, American Indian, or Alaska Native person."
+Higher-risk ethnic background,INCREASES_RISK_OF,Gestational Diabetes,stated,CDC - Diabetes Risk Factors,"Are an African American, Hispanic or Latino, American Indian, Alaska Native, Native Hawaiian, or Pacific Islander person."
+High blood pressure,INCREASES_RISK_OF,Prediabetes,stated,CDC - Preventing Type 2 Diabetes,you may have a higher risk if you: ... Have high blood pressure.
+High blood pressure,INCREASES_RISK_OF,Type 2 Diabetes,stated,NIDDK - Type 2 Diabetes,Physical inactivity and certain health problems such as high blood pressure affect your chances of developing type 2 diabetes.
+Large waist circumference,INCREASES_RISK_OF,Type 2 Diabetes,stated,NIDDK - Risk Factors for Type 2 Diabetes,Having a large waist circumference is a risk factor for diabetes
+Family history of type 1 diabetes,INCREASES_RISK_OF,Type 1 Diabetes,stated,CDC - Diabetes Risk Factors,"Family history: Having a parent, brother, or sister with type 1 diabetes."
+Young age,INCREASES_RISK_OF,Type 1 Diabetes,stated,CDC - Diabetes Risk Factors,"it usually develops in children, teens, or young adults."
+Age over 25,INCREASES_RISK_OF,Gestational Diabetes,stated,CDC - Diabetes Risk Factors,You're at risk for gestational diabetes (diabetes while pregnant) if you: ... Are more than 25 years old.
+Polycystic ovary syndrome,INCREASES_RISK_OF,Gestational Diabetes,stated,CDC - Diabetes Risk Factors,Have a hormone disorder called polycystic ovary syndrome
+High blood sugar,INCREASES_RISK_OF,Type 2 Diabetes,derived,NIDDK - Preventing Type 2 Diabetes,"levels are higher than normal, but not high enough to be called diabetes. Having prediabetes is serious because it raises your chance of developing type 2 diabetes."
+Tobacco use,INCREASES_RISK_OF,Type 2 Diabetes,derived,WHO - Diabetes fact sheet,"A healthy diet, regular physical activity, maintaining a normal body weight and avoiding tobacco use are ways to prevent or delay the onset of type 2 diabetes."
+Prediabetes,CAN_PROGRESS_TO,Type 2 Diabetes,stated,CDC - Preventing Type 2 Diabetes,"Before developing type 2 diabetes, most people have prediabetes."
+Gestational Diabetes,CAN_PROGRESS_TO,Type 2 Diabetes,stated,NIDDK - Preventing Type 2 Diabetes,"Even if your gestational diabetes goes away, you still have a greater chance of developing type 2 diabetes within 5 to 10 years."
+Type 2 Diabetes,HAS_SYMPTOM,Frequent urination,stated,CDC - Symptoms of Diabetes,"Both type 1 and type 2 diabetes can have similar symptoms, including: ... Frequent urination (peeing)."
+Type 1 Diabetes,HAS_SYMPTOM,Frequent urination,stated,CDC - Symptoms of Diabetes,"Both type 1 and type 2 diabetes can have similar symptoms, including: ... Frequent urination (peeing)."
+Type 2 Diabetes,HAS_SYMPTOM,Increased thirst,stated,CDC - Symptoms of Diabetes,"Both type 1 and type 2 diabetes can have similar symptoms, including: ... Increased thirst and hunger."
+Type 1 Diabetes,HAS_SYMPTOM,Increased thirst,stated,CDC - Symptoms of Diabetes,"Both type 1 and type 2 diabetes can have similar symptoms, including: ... Increased thirst and hunger."
+Type 2 Diabetes,HAS_SYMPTOM,Increased hunger,stated,CDC - Symptoms of Diabetes,"Both type 1 and type 2 diabetes can have similar symptoms, including: ... Increased thirst and hunger."
+Type 1 Diabetes,HAS_SYMPTOM,Increased hunger,stated,CDC - Symptoms of Diabetes,"Both type 1 and type 2 diabetes can have similar symptoms, including: ... Increased thirst and hunger."
+Type 2 Diabetes,HAS_SYMPTOM,Unplanned weight loss,stated,CDC - Symptoms of Diabetes,"Both type 1 and type 2 diabetes can have similar symptoms, including: ... Losing weight without trying."
+Type 1 Diabetes,HAS_SYMPTOM,Unplanned weight loss,stated,CDC - Symptoms of Diabetes,"Both type 1 and type 2 diabetes can have similar symptoms, including: ... Losing weight without trying."
+Type 2 Diabetes,HAS_SYMPTOM,Fatigue,stated,CDC - Symptoms of Diabetes,"Both type 1 and type 2 diabetes can have similar symptoms, including: ... Fatigue (tiredness)."
+Type 1 Diabetes,HAS_SYMPTOM,Fatigue,stated,CDC - Symptoms of Diabetes,"Both type 1 and type 2 diabetes can have similar symptoms, including: ... Fatigue (tiredness)."
+Type 2 Diabetes,HAS_SYMPTOM,Irritability or mood changes,stated,CDC - Symptoms of Diabetes,"Both type 1 and type 2 diabetes can have similar symptoms, including: ... Feeling irritable or moody."
+Type 1 Diabetes,HAS_SYMPTOM,Irritability or mood changes,stated,CDC - Symptoms of Diabetes,"Both type 1 and type 2 diabetes can have similar symptoms, including: ... Feeling irritable or moody."
+Type 2 Diabetes,HAS_SYMPTOM,Frequent infections,stated,CDC - Symptoms of Diabetes,"Both type 1 and type 2 diabetes can have similar symptoms, including: ... Frequent urinary tract infections (UTIs) or yeast infections."
+Type 1 Diabetes,HAS_SYMPTOM,Frequent infections,stated,CDC - Symptoms of Diabetes,"Both type 1 and type 2 diabetes can have similar symptoms, including: ... Frequent urinary tract infections (UTIs) or yeast infections."
+Type 1 Diabetes,HAS_SYMPTOM,Diabetic ketoacidosis,stated,CDC - Symptoms of Diabetes,People with type 1 diabetes may also have these symptoms: Diabetic ketoacidosis (DKA).
+Type 1 Diabetes,HAS_SYMPTOM,Bed-wetting in children,stated,CDC - Symptoms of Diabetes,"In children, unexplained bed-wetting or increased accidents could be a sign of type 1 diabetes."
+Type 2 Diabetes,HAS_SYMPTOM,Slow-healing sores,stated,CDC - Symptoms of Diabetes,"Some additional symptoms more common in type 2 diabetes include: ... Cuts, sores, or wounds that are very slow to heal."
+Type 2 Diabetes,HAS_SYMPTOM,Dark skin patches,stated,CDC - Symptoms of Diabetes,"Some additional symptoms more common in type 2 diabetes include: ... Dark patches of skin around the neck, armpits, or groin."
+Type 2 Diabetes,HAS_SYMPTOM,Numbness or tingling in hands or feet,stated,CDC - Symptoms of Diabetes,Some additional symptoms more common in type 2 diabetes include: ... Numbness or tingling in the hands or feet.
+Prediabetes,DIAGNOSED_BY,A1C test,stated,CDC - A1C Test for Diabetes and Prediabetes,Your A1C is used to diagnose prediabetes and diabetes
+Type 2 Diabetes,DIAGNOSED_BY,A1C test,stated,CDC - A1C Test for Diabetes and Prediabetes,Your A1C is used to diagnose prediabetes and diabetes
+Type 1 Diabetes,DIAGNOSED_BY,A1C test,stated,CDC - Diabetes Testing,"Tests for type 1 diabetes, type 2 diabetes, prediabetes, and gestational diabetes"
+Prediabetes,DIAGNOSED_BY,Fasting blood sugar test,stated,NIDDK - Diabetes Tests and Diagnosis,Doctors use a variety of tests to diagnose diabetes and prediabetes. ... Fasting plasma glucose test
+Type 2 Diabetes,DIAGNOSED_BY,Fasting blood sugar test,stated,NIDDK - Diabetes Tests and Diagnosis,Doctors use a variety of tests to diagnose diabetes and prediabetes. ... Fasting plasma glucose test
+Type 1 Diabetes,DIAGNOSED_BY,Fasting blood sugar test,stated,CDC - Diabetes Testing,"Tests for type 1 diabetes, type 2 diabetes, prediabetes, and gestational diabetes ... Fasting blood sugar test"
+Type 2 Diabetes,DIAGNOSED_BY,Glucose tolerance test,stated,NIDDK - Diabetes Tests and Diagnosis,"The oral glucose tolerance test (OGTT) helps doctors detect type 2 diabetes, prediabetes, and gestational diabetes."
+Prediabetes,DIAGNOSED_BY,Glucose tolerance test,stated,NIDDK - Diabetes Tests and Diagnosis,"The oral glucose tolerance test (OGTT) helps doctors detect type 2 diabetes, prediabetes, and gestational diabetes."
+Gestational Diabetes,DIAGNOSED_BY,Glucose tolerance test,stated,NIDDK - Diabetes Tests and Diagnosis,"The oral glucose tolerance test (OGTT) helps doctors detect type 2 diabetes, prediabetes, and gestational diabetes."
+Type 2 Diabetes,DIAGNOSED_BY,Random blood sugar test,stated,NIDDK - Diabetes Tests and Diagnosis,doctors use the random plasma glucose test to diagnose diabetes when you have symptoms of diabetes
+Type 1 Diabetes,DIAGNOSED_BY,Random blood sugar test,stated,CDC - Diabetes Testing,"Tests for type 1 diabetes, type 2 diabetes, prediabetes, and gestational diabetes ... Random blood sugar test"
+Gestational Diabetes,DIAGNOSED_BY,Glucose screening test,stated,CDC - Diabetes Testing,Tests for gestational diabetes Glucose screening test
+Type 1 Diabetes,DIAGNOSED_BY,Autoantibody test,stated,NIDDK - Diabetes Tests and Diagnosis,"If autoantibodies for diabetes are found in your blood, you may have type 1 diabetes."
+Type 1 Diabetes,DIAGNOSED_BY,Urine ketone test,stated,CDC - Diabetes Testing,Having ketones in your urine indicates you have type 1 diabetes instead of type 2.
+Weight loss,REDUCES,Overweight or obesity,stated,CDC - Diabetes Risk Factors,Losing weight if you have overweight or obesity.
+Weight loss,REDUCES,Non-alcoholic fatty liver disease,stated,NIDDK - Type 2 Diabetes,Losing weight if you are overweight or have obesity can improve NAFLD.
+Weight loss,REDUCES,High blood sugar,derived,NIDDK - Preventing Type 2 Diabetes,"If you have prediabetes, you can lower your chance of developing type 2 diabetes. Lose weight if you need to"
+Regular physical activity,REDUCES,Physical inactivity,stated,CDC - Diabetes Risk Factors,Some behavior changes to lower your risk include: Increasing physical activity.
+Regular physical activity,REDUCES,Overweight or obesity,stated,CDC - Preventing Type 2 Diabetes with the Lifestyle Change Program,help you lose weight by eating better and being more physically active
+Regular physical activity,REDUCES,High blood sugar,derived,NIDDK - Preventing Type 2 Diabetes,Being physically active is one way to help prevent prediabetes from progressing to type 2 diabetes.
+Healthy eating,REDUCES,Overweight or obesity,stated,CDC - Preventing Type 2 Diabetes with the Lifestyle Change Program,help you lose weight by eating better and being more physically active
+Healthy eating,REDUCES,High blood sugar,derived,NIDDK - Preventing Type 2 Diabetes,"become more physically active, and follow a reduced-calorie eating plan."
+Lifestyle change program,REDUCES,Overweight or obesity,stated,CDC - Preventing Type 2 Diabetes with the Lifestyle Change Program,The lifestyle change program can help you lose weight
+Lifestyle change program,REDUCES,Physical inactivity,stated,CDC - Preventing Type 2 Diabetes with the Lifestyle Change Program,"eating healthier, reducing stress, and getting more physical activity"
+Lifestyle change program,REDUCES,High blood sugar,derived,CDC - Preventing Type 2 Diabetes,"If your doctor confirms you have prediabetes, join the CDC-recognized National Diabetes Prevention Program"
+Avoiding tobacco,REDUCES,Tobacco use,stated,WHO - Diabetes fact sheet,not smoke tobacco.
