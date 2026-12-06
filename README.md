@@ -66,6 +66,7 @@ python -m src.graph.load_graph            # loads data/graph/*.csv into Neo4j
 python -m scripts.check_setup             # every line should say OK
 pytest -q                                 # tools + agent loop
 python -m src.app                         # chat
+streamlit run streamlit_app.py
 ```
 
 
@@ -77,6 +78,7 @@ docker start neo4j-diabetes               # or press Start in Neo4j Desktop
 # make sure Ollama is running (the Ollama app, or: ollama serve)
 python -m scripts.check_setup
 python -m src.app                         # logs go to logs/run_YYYYMMDD.jsonl
+streamlit run streamlit_app.py
 ```
 Rebuild only what changed: documents -> `build_index`, graph CSVs -> `load_graph`, ML code -> `train`.
 
@@ -94,6 +96,7 @@ src/agent/    state.py, nodes.py, graph.py, tools.py, llm.py, prompts.py, logger
 src/app.py    command-line chat
 data/         raw dataset, health documents, graph CSVs
 artifacts/.   chromadb, ml model
+streamlit_app.py  browser chat window (Streamlit), shows each iteration live
 ```
 
 ## Data and design notes

@@ -3,6 +3,7 @@ langgraph>=0.2
 langchain-core>=0.3
 langchain-ollama>=0.3        # local LLM through Ollama (offline)
 python-dotenv>=1.0
+streamlit>=1.40 
 
 # Tools
 pandas>=2.0
