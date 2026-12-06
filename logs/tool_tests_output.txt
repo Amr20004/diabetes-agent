@@ -1,0 +1,180 @@
+
+======================================================================
+TOOL: predict_risk
+======================================================================
+
+Case 1: High-risk patient (all main values given)
+  Input : {'glucose': 180, 'bmi': 38, 'age': 55, 'blood_pressure': 85, 'pregnancies': 3}
+  Output: {
+            "risk_category": "high",
+            "probability": 0.94,
+            "inputs_used": {
+              "Pregnancies": 3.0,
+              "Glucose": 180.0,
+              "BloodPressure": 85.0,
+              "BMI": 38.0,
+              "Age": 55.0
+            },
+            "imputed_with_median": [
+              "SkinThickness",
+              "Insulin",
+              "DiabetesPedigreeFunction"
+            ],
+            "note": "Educational estimate from a small dataset, not a medical diagnosis."
+          }
+  Result: PASS
+
+Case 2: Low-risk patient (only the 3 required values)
+  Input : {'glucose': 85, 'bmi': 22, 'age': 25}
+  Output: {
+            "risk_category": "low",
+            "probability": 0.04,
+            "inputs_used": {
+              "Glucose": 85.0,
+              "BMI": 22.0,
+              "Age": 25.0
+            },
+            "imputed_with_median": [
+              "Pregnancies",
+              "BloodPressure",
+              "SkinThickness",
+              "Insulin",
+              "DiabetesPedigreeFunction"
+            ],
+            "note": "Educational estimate from a small dataset, not a medical diagnosis."
+          }
+  Result: PASS
+
+Case 3: Missing required values (no glucose, no age) -> error, no crash
+  Input : {'bmi': 30}
+  Output: {
+            "error": "missing_required_features",
+            "missing": [
+              "Glucose",
+              "Age"
+            ],
+            "hint": "Ask the user for these values; do not guess them."
+          }
+  Result: PASS
+
+predict_risk: 3/3 passed
+
+======================================================================
+TOOL: search_docs
+======================================================================
+
+Case 1: Question about prevention
+  Input : {'query': 'How can I prevent type 2 diabetes?'}
+  Output: {
+            "query": "How can I prevent type 2 diabetes?",
+            "passages": [
+              {
+                "text": "lated health problems\nHow can I lower my chances of developing type 2 diabetes?\nResearch such as the\nDiabetes Prevention Program\n, sponsored by the National Institutes of Health, has shown that you can take steps to reduce your chances of developing type 2 diabetes if you have risk factors for the disease. Here are some things you can do to lower your risk:\nLose weight if you are overweight, and keep it off.\nYou may be able to prevent or delay diabetes by losing 5 to 7 percent of your current weight.\nFor instance, if you weigh 200 pounds, your goal would be to lose about 10 to 14 pounds.",
+                "title": "NIDDK - Type 2 Diabetes",
+                "source": "https://www.niddk.nih.gov/health-information/diab
+  Result: PASS
+
+Case 2: Question about the A1C test
+  Input : {'query': 'What does an A1C test measure?'}
+  Output: {
+            "query": "What does an A1C test measure?",
+            "passages": [
+              {
+                "text": "A1C Test for Diabetes and Prediabetes\nThe A1C test—also known as the hemoglobin A1C or HbA1c test—is a simple blood test.\nYour A1C is used to diagnose prediabetes and diabetes, and monitor your progress.\nFind out more about the test, and your A1C goals.\nWhat does the A1C test measure?\nWhen you check your blood sugar at home, it's a snapshot of a single point in time. But your blood sugar constantly changes, so this doesn't give you a complete picture. The A1C test measures your average blood sugar levels over the past 3 months.",
+                "title": "CDC - A1C Test for Diabetes and Prediabetes",
+                "source": "https://www.cdc.gov/diabetes/diabetes-testing/prediabetes-a1c-test.html",
+                "distance": 0.78
+  Result: PASS
+
+Case 3: Empty query -> error, no crash
+  Input : {'query': ''}
+  Output: {
+            "error": "query must be a non-empty string"
+          }
+  Result: PASS
+
+search_docs: 3/3 passed
+
+======================================================================
+TOOL: graph_query
+======================================================================
+
+Case 1: Tests for a condition, written as an alias ('type 2')
+  Input : {'query_type': 'tests', 'name': 'type 2'}
+  Output: {
+            "query_type": "tests",
+            "name": "type 2",
+            "results": [
+              {
+                "start": "Type 2 Diabetes",
+                "result": "A1C test",
+                "detail": "Average blood sugar over the past 2-3 months. No fasting needed. Normal below 5.7%; prediabetes 5.7-6.4%; diabetes 6.5% or above. Can be inaccurate with kidney failure, some blood disorders, some medicines, blood loss or transfusions, early or late pregnancy.",
+                "source_doc": "CDC - A1C Test for Diabetes and Prediabetes"
+              },
+              {
+                "start": "Type 2 Diabetes",
+                "result": "Fasting blood sugar test",
+                "detail": "Taken after an overnight fast (at least 8 hours). Normal 99 mg/dL or below; prediabetes 100-125 mg/dL; diabetes 126 mg/dL or above.",
+                "source_doc": "NIDDK - Diabetes Tests and Diagnosis"
+              },
+              {
+                "star
+  Result: PASS
+
+Case 2: Symptom to condition ('Increased thirst')
+  Input : {'query_type': 'causes_of_symptom', 'name': 'Increased thirst'}
+  Output: {
+            "query_type": "causes_of_symptom",
+            "name": "Increased thirst",
+            "results": [
+              {
+                "start": "Increased thirst",
+                "result": "Type 1 Diabetes",
+                "source_doc": "CDC - Symptoms of Diabetes"
+              },
+              {
+                "start": "Increased thirst",
+                "result": "Type 2 Diabetes",
+                "source_doc": "CDC - Symptoms of Diabetes"
+              }
+            ]
+          }
+  Result: PASS
+
+Case 3: Unknown name ('sugar disease') -> error with the list of valid names
+  Input : {'query_type': 'tests', 'name': 'sugar disease'}
+  Output: {
+            "error": "nothing found for 'sugar disease' with query_type 'tests'",
+            "hint": "Retry with an exact name from valid_names that fits this query_type.",
+            "valid_names": {
+              "Condition": [
+                "Gestational Diabetes",
+                "Prediabetes",
+                "Type 1 Diabetes",
+                "Type 2 Diabetes"
+              ],
+              "Prevention": [
+                "Avoiding tobacco",
+                "Healthy eating",
+                "Lifestyle change program",
+                "Regular physical activity",
+                "Weight loss"
+              ],
+              "RiskFactor": [
+                "Age 45 or older",
+                "Age over 25",
+                "Baby born over 9 pounds",
+                "Family history of diabetes",
+                "Family history of type 1 diabetes",
+                "High blood pressure",
+                "High blood sugar",
+                "Higher-risk ethnic background",
+                "History of gestational diabetes",
+                "Large waist c
+  Result: PASS
+
+graph_query: 3/3 passed
+
+======================================================================
+TOTAL: 9/9 tool tests passed
+======================================================================
